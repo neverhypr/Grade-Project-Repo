@@ -3,7 +3,7 @@ name: Build and Release APK
 on:
   push:
     tags:
-      - 'v*'
+      - 'v0.1'
 
 permissions:
   contents: write
