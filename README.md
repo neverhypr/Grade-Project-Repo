@@ -3,7 +3,6 @@ Is an example app in that you can check information about available routes in yo
 Made in Jetpack Compose and uses Material 3 Expressive.
 
 ## Progress
-
 - [x] Mockup and design
 - [x] Logo
 - [ ] Make it into Android
