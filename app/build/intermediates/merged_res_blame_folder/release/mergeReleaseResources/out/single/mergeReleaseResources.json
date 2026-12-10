@@ -1,0 +1,122 @@
+[
+    {
+        "merged": "/home/neverhypr/.gradle/daemon/9.6.0/io.github.neverhypr.routy.app-release-40:/mipmap-mdpi_ic_launcher_foreground.png.flat",
+        "source": "/home/neverhypr/.gradle/daemon/9.6.0/io.github.neverhypr.routy.app-main-41:/mipmap-mdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "/home/neverhypr/.gradle/daemon/9.6.0/io.github.neverhypr.routy.app-release-40:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "/home/neverhypr/.gradle/daemon/9.6.0/io.github.neverhypr.routy.app-main-41:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "/home/neverhypr/.gradle/daemon/9.6.0/io.github.neverhypr.routy.app-release-40:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "/home/neverhypr/.gradle/daemon/9.6.0/io.github.neverhypr.routy.app-main-41:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/home/neverhypr/.gradle/daemon/9.6.0/io.github.neverhypr.routy.app-release-40:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "/home/neverhypr/.gradle/daemon/9.6.0/io.github.neverhypr.routy.app-main-41:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/home/neverhypr/.gradle/daemon/9.6.0/io.github.neverhypr.routy.app-release-40:/font_google_sans_flex.ttf.flat",
+        "source": "/home/neverhypr/.gradle/daemon/9.6.0/io.github.neverhypr.routy.app-main-41:/font/google_sans_flex.ttf"
+    },
+    {
+        "merged": "/home/neverhypr/.gradle/daemon/9.6.0/io.github.neverhypr.routy.app-release-40:/mipmap-xhdpi_ic_launcher_foreground.png.flat",
+        "source": "/home/neverhypr/.gradle/daemon/9.6.0/io.github.neverhypr.routy.app-main-41:/mipmap-xhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "io.github.neverhypr.routy.app-release-40:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "io.github.neverhypr.routy.app-main-41:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "/home/neverhypr/.gradle/daemon/9.6.0/io.github.neverhypr.routy.app-release-40:/mipmap-hdpi_ic_launcher_foreground.png.flat",
+        "source": "/home/neverhypr/.gradle/daemon/9.6.0/io.github.neverhypr.routy.app-main-41:/mipmap-hdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "/home/neverhypr/.gradle/daemon/9.6.0/io.github.neverhypr.routy.app-release-40:/mipmap-hdpi_ic_launcher_monochrome.png.flat",
+        "source": "/home/neverhypr/.gradle/daemon/9.6.0/io.github.neverhypr.routy.app-main-41:/mipmap-hdpi/ic_launcher_monochrome.png"
+    },
+    {
+        "merged": "/home/neverhypr/.gradle/daemon/9.6.0/io.github.neverhypr.routy.app-release-40:/mipmap-xxxhdpi_ic_launcher_background.png.flat",
+        "source": "/home/neverhypr/.gradle/daemon/9.6.0/io.github.neverhypr.routy.app-main-41:/mipmap-xxxhdpi/ic_launcher_background.png"
+    },
+    {
+        "merged": "/home/neverhypr/.gradle/daemon/9.6.0/io.github.neverhypr.routy.app-release-40:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "/home/neverhypr/.gradle/daemon/9.6.0/io.github.neverhypr.routy.app-main-41:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/home/neverhypr/.gradle/daemon/9.6.0/io.github.neverhypr.routy.app-release-40:/mipmap-xxxhdpi_ic_launcher_monochrome.png.flat",
+        "source": "/home/neverhypr/.gradle/daemon/9.6.0/io.github.neverhypr.routy.app-main-41:/mipmap-xxxhdpi/ic_launcher_monochrome.png"
+    },
+    {
+        "merged": "/home/neverhypr/.gradle/daemon/9.6.0/io.github.neverhypr.routy.app-release-40:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "/home/neverhypr/.gradle/daemon/9.6.0/io.github.neverhypr.routy.app-main-41:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/home/neverhypr/.gradle/daemon/9.6.0/io.github.neverhypr.routy.app-release-40:/mipmap-mdpi_ic_launcher_background.png.flat",
+        "source": "/home/neverhypr/.gradle/daemon/9.6.0/io.github.neverhypr.routy.app-main-41:/mipmap-mdpi/ic_launcher_background.png"
+    },
+    {
+        "merged": "/home/neverhypr/.gradle/daemon/9.6.0/io.github.neverhypr.routy.app-release-40:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "/home/neverhypr/.gradle/daemon/9.6.0/io.github.neverhypr.routy.app-main-41:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/home/neverhypr/.gradle/daemon/9.6.0/io.github.neverhypr.routy.app-release-40:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "/home/neverhypr/.gradle/daemon/9.6.0/io.github.neverhypr.routy.app-main-41:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/home/neverhypr/.gradle/daemon/9.6.0/io.github.neverhypr.routy.app-release-40:/mipmap-mdpi_ic_launcher_monochrome.png.flat",
+        "source": "/home/neverhypr/.gradle/daemon/9.6.0/io.github.neverhypr.routy.app-main-41:/mipmap-mdpi/ic_launcher_monochrome.png"
+    },
+    {
+        "merged": "/home/neverhypr/.gradle/daemon/9.6.0/io.github.neverhypr.routy.app-release-40:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "/home/neverhypr/.gradle/daemon/9.6.0/io.github.neverhypr.routy.app-main-41:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/home/neverhypr/.gradle/daemon/9.6.0/io.github.neverhypr.routy.app-release-40:/mipmap-xxhdpi_ic_launcher_foreground.png.flat",
+        "source": "/home/neverhypr/.gradle/daemon/9.6.0/io.github.neverhypr.routy.app-main-41:/mipmap-xxhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "/home/neverhypr/.gradle/daemon/9.6.0/io.github.neverhypr.routy.app-release-40:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "/home/neverhypr/.gradle/daemon/9.6.0/io.github.neverhypr.routy.app-main-41:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/home/neverhypr/.gradle/daemon/9.6.0/io.github.neverhypr.routy.app-release-40:/mipmap-xxxhdpi_ic_launcher_foreground.png.flat",
+        "source": "/home/neverhypr/.gradle/daemon/9.6.0/io.github.neverhypr.routy.app-main-41:/mipmap-xxxhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "/home/neverhypr/.gradle/daemon/9.6.0/io.github.neverhypr.routy.app-release-40:/mipmap-hdpi_ic_launcher_background.png.flat",
+        "source": "/home/neverhypr/.gradle/daemon/9.6.0/io.github.neverhypr.routy.app-main-41:/mipmap-hdpi/ic_launcher_background.png"
+    },
+    {
+        "merged": "/home/neverhypr/.gradle/daemon/9.6.0/io.github.neverhypr.routy.app-release-40:/mipmap-xhdpi_ic_launcher_monochrome.png.flat",
+        "source": "/home/neverhypr/.gradle/daemon/9.6.0/io.github.neverhypr.routy.app-main-41:/mipmap-xhdpi/ic_launcher_monochrome.png"
+    },
+    {
+        "merged": "/home/neverhypr/.gradle/daemon/9.6.0/io.github.neverhypr.routy.app-release-40:/mipmap-xxhdpi_ic_launcher_background.png.flat",
+        "source": "/home/neverhypr/.gradle/daemon/9.6.0/io.github.neverhypr.routy.app-main-41:/mipmap-xxhdpi/ic_launcher_background.png"
+    },
+    {
+        "merged": "/home/neverhypr/.gradle/daemon/9.6.0/io.github.neverhypr.routy.app-release-40:/mipmap-xxhdpi_ic_launcher_monochrome.png.flat",
+        "source": "/home/neverhypr/.gradle/daemon/9.6.0/io.github.neverhypr.routy.app-main-41:/mipmap-xxhdpi/ic_launcher_monochrome.png"
+    },
+    {
+        "merged": "/home/neverhypr/.gradle/daemon/9.6.0/io.github.neverhypr.routy.app-release-40:/mipmap-xhdpi_ic_launcher_background.png.flat",
+        "source": "/home/neverhypr/.gradle/daemon/9.6.0/io.github.neverhypr.routy.app-main-41:/mipmap-xhdpi/ic_launcher_background.png"
+    },
+    {
+        "merged": "/home/neverhypr/.gradle/daemon/9.6.0/io.github.neverhypr.routy.app-release-40:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "/home/neverhypr/.gradle/daemon/9.6.0/io.github.neverhypr.routy.app-main-41:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/home/neverhypr/.gradle/daemon/9.6.0/io.github.neverhypr.routy.app-release-40:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "/home/neverhypr/.gradle/daemon/9.6.0/io.github.neverhypr.routy.app-main-41:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "io.github.neverhypr.routy.app-release-40:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "io.github.neverhypr.routy.app-main-41:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "/home/neverhypr/.gradle/daemon/9.6.0/io.github.neverhypr.routy.app-release-40:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "/home/neverhypr/.gradle/daemon/9.6.0/io.github.neverhypr.routy.app-main-41:/mipmap-mdpi/ic_launcher.png"
+    }
+]

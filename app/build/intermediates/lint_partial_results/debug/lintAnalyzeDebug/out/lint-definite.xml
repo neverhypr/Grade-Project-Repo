@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 9.5.3" type="incidents">
+
+    <incident
+        id="RedundantLabel"
+        severity="warning"
+        message="Redundant label can be removed">
+        <fix-attribute
+            description="Delete label"
+            namespace="http://schemas.android.com/apk/res/android"
+            attribute="label"/>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*manifest*0}"
+            line="13"
+            column="13"
+            startOffset="389"
+            endLine="13"
+            endColumn="40"
+            endOffset="416"/>
+    </incident>
+
+    <incident
+        id="AndroidGradlePluginVersion"
+        severity="warning"
+        message="A newer version of Gradle than 9.6.0 is available: 9.9.3">
+        <fix-replace
+            description="Update to 9.9.3"
+            oldString="9.6.0"
+            replacement="9.9.3"
+            priority="0"/>
+        <location
+            file="$HOME/Proyectos/UT-Compose/gradle/wrapper/gradle-wrapper.properties"
+            line="3"
+            column="17"
+            startOffset="81"
+            endLine="3"
+            endColumn="80"
+            endOffset="144"/>
+    </incident>
+
+    <incident
+        id="ModifierParameter"
+        severity="warning"
+        message="Modifier parameter should be the first optional parameter">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/utcompose/ui/screens/HistoryScreen.kt"
+            line="25"
+            column="5"
+            startOffset="960"
+            endLine="25"
+            endColumn="13"
+            endOffset="968"/>
+    </incident>
+
+    <incident
+        id="ModifierParameter"
+        severity="warning"
+        message="Modifier parameter should be the first optional parameter">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/utcompose/ui/screens/HomeScreen.kt"
+            line="37"
+            column="5"
+            startOffset="1550"
+            endLine="37"
+            endColumn="13"
+            endOffset="1558"/>
+    </incident>
+
+    <incident
+        id="ModifierParameter"
+        severity="warning"
+        message="Modifier parameter should be the first optional parameter">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/utcompose/ui/screens/OnboardingScreen.kt"
+            line="13"
+            column="5"
+            startOffset="415"
+            endLine="13"
+            endColumn="13"
+            endOffset="423"/>
+    </incident>
+
+    <incident
+        id="ModifierParameter"
+        severity="warning"
+        message="Modifier parameter should be the first optional parameter">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/utcompose/ui/screens/SavedScreen.kt"
+            line="27"
+            column="5"
+            startOffset="1051"
+            endLine="27"
+            endColumn="13"
+            endOffset="1059"/>
+    </incident>
+
+    <incident
+        id="AutoboxingStateCreation"
+        severity="informational"
+        message="Prefer `mutableIntStateOf` instead of `mutableStateOf`">
+        <fix-replace
+            description="Replace with mutableIntStateOf"
+            replacement="androidx.compose.runtime.mutableIntStateOf"
+            shortenNames="true"
+            priority="0">
+            <range
+                file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/utcompose/ui/screens/AppViewModel.kt"
+                startOffset="1057"
+                endOffset="1071"/>
+        </fix-replace>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/example/utcompose/ui/screens/AppViewModel.kt"
+            line="34"
+            column="20"
+            startOffset="1057"
+            endLine="34"
+            endColumn="34"
+            endOffset="1071"/>
+    </incident>
+
+</incidents>

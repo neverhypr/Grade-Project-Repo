@@ -1,0 +1,8 @@
+io.github.neverhypr.routy.app-pngs-0 /home/neverhypr/Proyectos/UT-Compose/app/build/generated/res/pngs/release
+io.github.neverhypr.routy.app-updated_navigation_xml-1 /home/neverhypr/Proyectos/UT-Compose/app/build/generated/updated_navigation_xml/release
+io.github.neverhypr.routy.app-packageReleaseResources-2 /home/neverhypr/Proyectos/UT-Compose/app/build/intermediates/incremental/release/packageReleaseResources/merged.dir
+io.github.neverhypr.routy.app-packageReleaseResources-3 /home/neverhypr/Proyectos/UT-Compose/app/build/intermediates/incremental/release/packageReleaseResources/stripped.dir
+io.github.neverhypr.routy.app-release-4 /home/neverhypr/Proyectos/UT-Compose/app/build/intermediates/merged_res/release/mergeReleaseResources
+io.github.neverhypr.routy.app-main-5 /home/neverhypr/Proyectos/UT-Compose/app/src/main/res
+io.github.neverhypr.routy.app-release-6 /home/neverhypr/Proyectos/UT-Compose/app/src/release/res
+gradleHome-0 /home/neverhypr/.gradle
